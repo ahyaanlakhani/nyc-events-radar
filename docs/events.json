@@ -1,68 +1,9 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-11-28T20:47:34.346348+00:00",
+  "generated_at": "2026-11-29T21:11:41.838659+00:00",
   "timezone": "America/New_York",
   "events": [
-    {
-      "id": "d5c3f69b3f864baa",
-      "title": "AI App Challenge Create Your First App In 7 Days",
-      "start": "2026-11-28T14:00:00-05:00",
-      "end": "2026-11-28T16:00:00-05:00",
-      "time_known": true,
-      "venue": "Chef Yu Restaurant (8th Ave Bet 36th & 37th Street), 520 8th Avenue, New York, NY 10007, New York, NY, US",
-      "format": "in-person",
-      "organizer": "NYC Business Owners Group Webs-Corp",
-      "description": "Learn AI Java App Coding Skills For Beginners, with the popular Java programming language. Learn by working on real life projects in NYC.",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "USD 39.0",
-      "is_free": false,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/ai-app-challenge-create-your-first-app-in-7-days-tickets-1993299714103",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/ai-app-challenge-create-your-first-app-in-7-days-tickets-1993299714103",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/ai-app-challenge-create-your-first-app-in-7-days-tickets-1993299714103"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "cf365469c12a4b33",
-      "title": "AI Engineer Kids Day",
-      "start": "2026-11-29T12:30:00-05:00",
-      "end": "2026-11-29T16:00:00-05:00",
-      "time_known": true,
-      "venue": "Chelsea, Chelsea, New York, NY, USA, New York, NY, New York, NY, us",
-      "format": "in-person",
-      "organizer": "Graph Database New York",
-      "description": "**\\*\\*\\* Registration is [required on this link](https://dev.neo4j.com/kidsday-aidev-nyc-meetup) not on Meetup.** Welcome to our very first AI Dev Kids Da",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.meetup.com/nycneo4j/events/317468979",
-      "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/nycneo4j/events/317468979/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
-      "sources": [
-        "https://www.meetup.com/nycneo4j/events/317468979"
-      ],
-      "extraction": "jsonld"
-    },
     {
       "id": "f24ddd173e54bbe5",
       "title": "Context Engineering Guild of New York City: November Edition",
@@ -87,7 +28,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-10T20:20:24.381421+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://luma.com/gl8rycz0"
       ],
@@ -116,7 +57,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-intelligence-what-is-smart-tickets-2004289336359"
       ],
@@ -146,7 +87,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-13T20:23:37.001585+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://createwith.com/event/new-york-ai-dev-nyc-2026-deeplearning-ai-nov-2026"
       ],
@@ -176,7 +117,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.hackathonradar.com/database/hackathon/santai-hackathon-1-2026"
       ],
@@ -205,7 +146,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-01T18:18:39.814150+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/ai-conferencecrew/events/317195000"
       ],
@@ -232,10 +173,10 @@
       "source_name": "ai-dev.deeplearning.ai",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "verification_reason": "The event page could not be rechecked. Details may come from search results or an earlier page; confirm them with the organizer.",
       "confidence": 25,
       "first_seen": "2026-11-21T19:59:06.273433+00:00",
-      "last_checked": "2026-11-27T21:51:41.372688+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://ai-dev.deeplearning.ai/"
       ],
@@ -264,7 +205,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-21T19:59:06.273433+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/meetup-group-grbqwgeh/events/316791882"
       ],
@@ -293,9 +234,38 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-27T21:51:41.372688+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.eventbrite.com/e/hitlab-innovators-summit-2026-tickets-1998385127712"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "37aed8ccf9ad2b3b",
+      "title": "AI AFTER: NYC Founders & Entrepreneurs Afterwork Hangout #9 (INDOOR)",
+      "start": "2026-12-01T18:00:00-05:00",
+      "end": "2026-12-01T22:00:00-05:00",
+      "time_known": true,
+      "venue": "230 Fifth Rooftop Bar, 1150 Broadway, New York, NY 10001, USA, New York, NY, New York, NY, us",
+      "format": "in-person",
+      "organizer": "AI CIRCLE for Entrepreneurs",
+      "description": "🥂 **9th EDITION!** An informal afterwork meetup for **entrepreneurs, founders, and builders working with AI** — and anyone curious about where it’s headin",
+      "categories": [
+        "AI/ML"
+      ],
+      "cost": "Cost not listed",
+      "is_free": null,
+      "student_only": false,
+      "source_url": "https://www.meetup.com/ai-circle-for-entrepreneurs/events/317489177",
+      "source_name": "Meetup",
+      "registration_url": "https://www.meetup.com/ai-circle-for-entrepreneurs/events/317489177/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
+      "first_seen": "2026-11-29T21:11:41.838659+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
+      "sources": [
+        "https://www.meetup.com/ai-circle-for-entrepreneurs/events/317489177"
       ],
       "extraction": "jsonld"
     },
@@ -322,7 +292,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.eventbrite.com/e/current-work-forms-of-intelligence-labor-tickets-2004234358920"
       ],
@@ -351,7 +321,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-13T20:23:37.001585+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://createwith.com/event/new-york-odsc-ai-nyc-2026-ai-for-work-summit-dec-2026"
       ],
@@ -410,7 +380,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.eventbrite.com/e/odsc-ai-nyc-ai-for-work-summit-tickets-1998353845145"
       ],
@@ -439,7 +409,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-12T20:41:42.016734+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://events.trymimetic.com/events/nyc/ai-for-work-summit-odsc-ai-nyc-dec-2026"
       ],
@@ -468,7 +438,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-10-27T18:36:08.669428+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/open-data-science-ny-odsc/events/316165866"
       ],
@@ -497,7 +467,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-12T20:41:42.016734+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://events.trymimetic.com/events/nyc/nyc-pitch-night-w-the-ai-collective-nov-2026"
       ],
@@ -526,7 +496,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://events.trymimetic.com/events/nyc/show-your-work-nyc-finance-leaders-on-ai-dec-2026"
       ],
@@ -556,7 +526,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-26T22:10:40.302339+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-tech-founders-investors-pitch-connect-i-manhattan-new-york-tickets-2004864757459"
       ],
@@ -586,7 +556,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-tech-networking-event-in-nyc-by-ascent-valley-tickets-1999718943190"
       ],
@@ -616,38 +586,9 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-tech-startup-night-i-manhattan-new-york-tickets-2004250218356"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "47838275f38efded",
-      "title": "AI AFTER: NYC Founders & Entrepreneurs Afterwork Hangout #9 (INDOOR)",
-      "start": "2026-12-02T18:00:00-05:00",
-      "end": "2026-12-02T22:00:00-05:00",
-      "time_known": true,
-      "venue": "230 Fifth Rooftop Bar, 1150 Broadway, New York, NY 10001, USA, New York, NY, New York, NY, us",
-      "format": "in-person",
-      "organizer": "AI CIRCLE for Entrepreneurs",
-      "description": "🥂 **9th EDITION!** An informal afterwork meetup for **entrepreneurs, founders, and builders working with AI** — and anyone curious about where it’s headin",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.meetup.com/ai-circle-for-entrepreneurs/events/317489177",
-      "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/ai-circle-for-entrepreneurs/events/317489177/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
-      "sources": [
-        "https://www.meetup.com/ai-circle-for-entrepreneurs/events/317489177"
       ],
       "extraction": "jsonld"
     },
@@ -674,7 +615,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/startup-networking-founder-ecosystem-new-york/events/316405909"
       ],
@@ -703,7 +644,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://events.trymimetic.com/events/nyc/nov-ai-engineers-devs-drinks-nov-2026"
       ],
@@ -732,7 +673,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://events.trymimetic.com/events/nyc/health-ai-happy-hour-health-frontier-nyc-dec-2026"
       ],
@@ -761,7 +702,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/nyc-ai-governance-safety/events/317288861"
       ],
@@ -790,7 +731,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/wagmi-connect-networking-events/events/317126638"
       ],
@@ -819,7 +760,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/wagmi-connect-networking-events/events/317126634"
       ],
@@ -848,7 +789,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/wagmi-connect-networking-events/events/317126637"
       ],
@@ -877,7 +818,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/wagmi-connect-networking-events/events/317126642"
       ],
@@ -901,12 +842,12 @@
       "student_only": false,
       "source_url": "https://www.meetup.com/wagmi-connect-networking-events/events/317126641",
       "source_name": "Meetup",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.meetup.com/wagmi-connect-networking-events/events/317126641/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-25T22:12:33.616328+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/wagmi-connect-networking-events/events/317126641"
       ],
@@ -931,12 +872,12 @@
       "student_only": false,
       "source_url": "https://www.meetup.com/wagmi-connect-networking-events/events/317126640",
       "source_name": "Meetup",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.meetup.com/wagmi-connect-networking-events/events/317126640/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-11-25T22:12:33.616328+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.meetup.com/wagmi-connect-networking-events/events/317126640"
       ],
@@ -1480,7 +1421,6 @@
       "organizer": "",
       "description": "Health Frontier NYC Hackathon 🗽 AI × Health × Bio Hackathon Hosted by Healthcare AI Guy Media, General Catalyst, and Percepta With partners: Hippocratic AI, Cognition, Modal, Decagon, CertifyOS, Yuzu Health, Judi Health, Fabric Health 📍 New York City | December 4–5, 2026 1.5 days. 100 incredible builders. AI × Health × Bio. We're bringing together",
       "categories": [
-        "AI/ML",
         "Emerging Tech"
       ],
       "cost": "Cost not listed",
@@ -1488,12 +1428,12 @@
       "student_only": false,
       "source_url": "https://www.hackathonradar.com/database/hackathon/health-frontier-nyc-hackathon-2026",
       "source_name": "hackathonradar.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.hackathonradar.com/database/hackathon/health-frontier-nyc-hackathon-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-18T21:10:24.492633+00:00",
-      "last_checked": "2026-11-25T22:12:33.616328+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.hackathonradar.com/database/hackathon/health-frontier-nyc-hackathon-2026"
       ],
@@ -1547,12 +1487,12 @@
       "student_only": false,
       "source_url": "https://www.hackathonradar.com/database/hackathon/agentic-finance-hack-2026",
       "source_name": "hackathonradar.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.hackathonradar.com/database/hackathon/agentic-finance-hack-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-12T20:41:42.016734+00:00",
-      "last_checked": "2026-11-25T22:12:33.616328+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.hackathonradar.com/database/hackathon/agentic-finance-hack-2026"
       ],
@@ -1692,10 +1632,10 @@
       "student_only": false,
       "source_url": "https://www.meetup.com/drawingnewyork/events/317457408",
       "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/drawingnewyork/events/317457408/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-26T22:10:40.302339+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -1721,10 +1661,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/deepline-gtm-ai-outcome-engineering-lightning-talks-nyc-speakers-from-ramp",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/deepline-gtm-ai-outcome-engineering-lightning-talks-nyc-speakers-from-ramp",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -1809,10 +1749,10 @@
       "student_only": false,
       "source_url": "https://happening-nyc.com/event/building-ai-applications-at-scale-new-york-city-7a09416a1f51277e7f00406c185321767f08",
       "source_name": "happening-nyc.com",
-      "registration_url": "https://happening-nyc.com/event/building-ai-applications-at-scale-new-york-city-7a09416a1f51277e7f00406c185321767f08",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-18T21:10:24.492633+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -1838,10 +1778,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/twilio-assemble-nyc-the-future-of-comms-ai-dec-2026",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/twilio-assemble-nyc-the-future-of-comms-ai-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-12T20:41:42.016734+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -1867,10 +1807,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/cornell-tech-presents-builders-and-disruptors-tickets-2004247941546",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/cornell-tech-presents-builders-and-disruptors-tickets-2004247941546",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -1897,10 +1837,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/from-pilot-to-patient-deploying-ai-agents-in-healthcare-dec-2026",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/from-pilot-to-patient-deploying-ai-agents-in-healthcare-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -1928,8 +1868,8 @@
       "source_name": "Eventbrite",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -1955,10 +1895,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/building-ai-applications-at-scale-new-york-city-tickets-2004916706841",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/building-ai-applications-at-scale-new-york-city-tickets-2004916706841",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -1984,10 +1924,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/pixels-and-poetics-exhibition-opening-tickets-2004793271643",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/pixels-and-poetics-exhibition-opening-tickets-2004793271643",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2013,10 +1953,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/data-and-ai-beyond-the-demo-an-executive-roundtable-dinner-dec-2026",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/data-and-ai-beyond-the-demo-an-executive-roundtable-dinner-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2043,10 +1983,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/nyc-ai-tech-industry-professionals-networking-event-tickets-2004164647411",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/nyc-ai-tech-industry-professionals-networking-event-tickets-2004164647411",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2073,10 +2013,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/nyc-ai-tech-startups-investors-innovators-networking-mixer-tickets-2004164363562",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/nyc-ai-tech-startups-investors-innovators-networking-mixer-tickets-2004164363562",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2103,10 +2043,10 @@
       "student_only": false,
       "source_url": "https://www.meetup.com/startup-pitch-networking-nyc/events/317311521",
       "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/startup-pitch-networking-nyc/events/317311521/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2133,10 +2073,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/ai-agents-security-tapas-night-before-the-ai-summit-dec-2026",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/ai-agents-security-tapas-night-before-the-ai-summit-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-12T20:41:42.016734+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2163,10 +2103,10 @@
       "student_only": false,
       "source_url": "https://createwith.com/event/new-york-the-ai-summit-new-york-where-commercial-ai-comes-to-life-dec-2026",
       "source_name": "createwith.com",
-      "registration_url": "https://createwith.com/event/new-york-the-ai-summit-new-york-where-commercial-ai-comes-to-life-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2194,10 +2134,10 @@
       "student_only": false,
       "source_url": "https://createwith.com/event/new-york-hackathon-the-ai-summit-new-york-dec-2026",
       "source_name": "createwith.com",
-      "registration_url": "https://createwith.com/event/new-york-hackathon-the-ai-summit-new-york-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2224,10 +2164,10 @@
       "student_only": false,
       "source_url": "https://createwith.com/event/new-york-the-ai-summit-new-york-2026-dec-2026",
       "source_name": "createwith.com",
-      "registration_url": "https://createwith.com/event/new-york-the-ai-summit-new-york-2026-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2283,10 +2223,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/introduction-to-statistical-computing-with-the-r-programming-language-tickets-2004785948740",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/introduction-to-statistical-computing-with-the-r-programming-language-tickets-2004785948740",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2312,10 +2252,10 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860",
       "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2344,8 +2284,8 @@
       "source_name": "Eventbrite",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2371,10 +2311,10 @@
       "student_only": false,
       "source_url": "https://www.meetup.com/startup-grind-nyc/events/316638863",
       "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/startup-grind-nyc/events/316638863/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-10-27T18:36:08.669428+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2401,10 +2341,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/the-ai-summit-after-hours-dec-2026",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/the-ai-summit-after-hours-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-12T20:41:42.016734+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2431,10 +2371,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/nyc-urban-tech-monthy-hack-night-dec-2026",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/nyc-urban-tech-monthy-hack-night-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2460,10 +2400,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/after-the-demo-nyc-data-ai-builders-happy-hour-dec-2026",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/after-the-demo-nyc-data-ai-builders-happy-hour-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2489,10 +2429,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/flatiron-ai-reading-group-flair-dec-2026-2",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/flatiron-ai-reading-group-flair-dec-2026-2",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2519,10 +2459,10 @@
       "student_only": false,
       "source_url": "https://createwith.com/event/new-york-pitch-for-5k-1pb-founder-pitch-night-dec-2026",
       "source_name": "createwith.com",
-      "registration_url": "https://createwith.com/event/new-york-pitch-for-5k-1pb-founder-pitch-night-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2579,8 +2519,8 @@
       "source_name": "Eventbrite",
       "registration_url": "",
       "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2606,10 +2546,10 @@
       "student_only": false,
       "source_url": "https://events.trymimetic.com/events/nyc/daytona-ai-builders-nyc-december-2026-dec-2026",
       "source_name": "events.trymimetic.com",
-      "registration_url": "https://events.trymimetic.com/events/nyc/daytona-ai-builders-nyc-december-2026-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
+      "registration_url": "",
+      "verification": "unverified",
+      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
+      "confidence": 25,
       "first_seen": "2026-11-12T20:41:42.016734+00:00",
       "last_checked": "2026-11-28T20:47:34.346348+00:00",
       "sources": [
@@ -2782,12 +2722,12 @@
       "student_only": false,
       "source_url": "https://www.hackathonradar.com/database/hackathon/madison-avenue-the-media-and-advertising-hackathon-powered-b-2026",
       "source_name": "hackathonradar.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.hackathonradar.com/database/hackathon/madison-avenue-the-media-and-advertising-hackathon-powered-b-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-25T22:12:33.616328+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.hackathonradar.com/database/hackathon/madison-avenue-the-media-and-advertising-hackathon-powered-b-2026"
       ],
@@ -3718,12 +3658,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/sf-51-feminist-futures-beyond-ai-refusing-inevitability-tickets-2001406695302",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/sf-51-feminist-futures-beyond-ai-refusing-inevitability-tickets-2001406695302",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-26T22:10:40.302339+00:00",
+      "last_checked": "2026-11-29T21:11:41.838659+00:00",
       "sources": [
         "https://www.eventbrite.com/e/sf-51-feminist-futures-beyond-ai-refusing-inevitability-tickets-2001406695302"
       ],
