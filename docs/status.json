@@ -1,20 +1,20 @@
 {
   "state": "partial",
-  "last_attempt": "2026-11-29T21:11:41.838659+00:00",
-  "last_success": "2026-11-29T21:11:41.838659+00:00",
-  "message": "125 upcoming events",
+  "last_attempt": "2026-12-01T03:38:37.346427+00:00",
+  "last_success": "2026-12-01T03:38:37.346427+00:00",
+  "message": "128 upcoming events",
   "warnings": [
     "Eventbrite: discovery page unavailable",
-    "Eventbrite: event page unavailable",
     "Facebook: event page unavailable",
-    "Luma: event page unavailable",
+    "LinkedIn: event page unavailable",
     "No extraction key configured; only structured event data can be read",
     "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
     "Tavily key not configured; using free web search only",
-    "ai-dev.deeplearning.ai: event page unavailable"
+    "cuny.edu: event page unavailable",
+    "events.trymimetic.com: event page unavailable"
   ],
-  "pages_checked": 47,
+  "pages_checked": 46,
   "llm_calls": 0,
   "search_credits_reserved": 0
 }
