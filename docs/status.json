@@ -1,15 +1,15 @@
 {
   "state": "partial",
-  "last_attempt": "2026-12-03T15:42:29.027039+00:00",
-  "last_success": "2026-12-03T15:42:29.027039+00:00",
-  "message": "97 upcoming events",
+  "last_attempt": "2026-12-04T21:24:50.847149+00:00",
+  "last_success": "2026-12-04T21:24:50.847149+00:00",
+  "message": "85 upcoming events",
   "warnings": [
     "Eventbrite: discovery page unavailable",
-    "Luma: event page unavailable",
     "No extraction key configured; only structured event data can be read",
     "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
     "Tavily key not configured; using free web search only",
+    "arclight.events: event page unavailable",
     "cloud.google.com: event page unavailable"
   ],
   "pages_checked": 58,
