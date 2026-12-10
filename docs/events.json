@@ -1,39 +1,9 @@
 {
   "schema_version": 1,
   "mode": "live",
-  "generated_at": "2026-12-08T23:57:42.862576+00:00",
+  "generated_at": "2026-12-10T03:59:16.506478+00:00",
   "timezone": "America/New_York",
   "events": [
-    {
-      "id": "1e658d66964e0be3",
-      "title": "Santai Hackathon #1",
-      "start": "2026-11-30T00:00:00-05:00",
-      "end": "2026-12-08T23:59:00-05:00",
-      "time_known": true,
-      "venue": "377 Broadway, 377 Broadway, New York, NY 10013, USA, New York, United States",
-      "format": "in-person",
-      "organizer": "",
-      "description": "Hey everyone! Whether you’ve never used ChatGPT or already have multiple GitHub projects, this is for you: We’re so excited to share that we’ll be hosting a virtual hackathon (with prize money!) based on the artifacts that you build on our collaborative AI platform, Santai. We bridge the gap for you to show the world your work: jointly build things",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.hackathonradar.com/database/hackathon/santai-hackathon-1-2026",
-      "source_name": "hackathonradar.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-01T03:38:37.346427+00:00",
-      "sources": [
-        "https://www.hackathonradar.com/database/hackathon/santai-hackathon-1-2026"
-      ],
-      "extraction": "jsonld"
-    },
     {
       "id": "61cb868e336e19fc",
       "title": "The AI Summit New York",
@@ -57,512 +27,9 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://newyork.theaisummit.com/"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "f530356695714f7d",
-      "title": "Twilio Assemble NYC: An AI Escape Room",
-      "start": "2026-12-08T17:00:00-05:00",
-      "end": "2026-12-08T21:00:00-05:00",
-      "time_known": true,
-      "venue": "74Wythe, 74Wythe, 74 Wythe Ave, Brooklyn, NY 11249, USA, Brooklyn, NY, US",
-      "format": "in-person",
-      "organizer": "Twilio NYC, Twilio, Jacopo Piazza, SWARM NYC, CUSP at NYU Tandon, Emily Ong, Major League Hacking",
-      "description": "Tue, Dec 8, 5 PM at 74Wythe, New York City. Free. 623 attending. Hosted by Twilio NYC, Twilio. The Twilio team is in town for the AI Summit, and we’re",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/twilio-assemble-nyc-the-future-of-comms-ai-dec-2026",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/twilio-assemble-nyc-the-future-of-comms-ai-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-12T20:41:42.016734+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/twilio-assemble-nyc-the-future-of-comms-ai-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "14b2967aa4c5e9fc",
-      "title": "Cornell Tech Presents: Builders and Disruptors",
-      "start": "2026-12-08T17:30:00-05:00",
-      "end": "2026-12-08T20:30:00-05:00",
-      "time_known": true,
-      "venue": "Verizon Executive Education Center, 34 North Loop Road, New York, NY 10044, New York, NY, US",
-      "format": "in-person",
-      "organizer": "The Studio Team at Cornell Tech",
-      "description": "Cornell Tech Presents: Builders and Disruptors",
-      "categories": [
-        "Emerging Tech"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/cornell-tech-presents-builders-and-disruptors-tickets-2004247941546",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/cornell-tech-presents-builders-and-disruptors-tickets-2004247941546",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/cornell-tech-presents-builders-and-disruptors-tickets-2004247941546"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "28cfd3ff73074ee9",
-      "title": "From Pilot to Patient: Deploying AI Agents in Healthcare",
-      "start": "2026-12-08T17:30:00-05:00",
-      "end": "2026-12-08T21:00:00-05:00",
-      "time_known": true,
-      "venue": "Civic Hall, Civic Hall, 124 E 14th St, New York, NY 10003, USA, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Christopher Martinez, Arun Prasad, Civic Hall, Sahar Mor (Bond AI), Tara Sangal, Rafa Barroso",
-      "description": "Tue, Dec 8, 5:30 PM at Civic Hall, New York City. Free. 251 attending. Approval required. Hosted by Christopher Martinez, Arun Prasad. More AI events in New York City on Mimetic.",
-      "categories": [
-        "AI/ML",
-        "Agents"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/from-pilot-to-patient-deploying-ai-agents-in-healthcare-dec-2026",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/from-pilot-to-patient-deploying-ai-agents-in-healthcare-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-12-04T21:24:50.847149+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/from-pilot-to-patient-deploying-ai-agents-in-healthcare-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "7220092b01363a58",
-      "title": "AIMLC Meetup: Did AI Break The Navier-Stokes Equations?",
-      "start": "2026-12-08T17:30:00-05:00",
-      "end": "2026-12-08T22:00:00-05:00",
-      "time_known": true,
-      "venue": "11 W 19th St, 11 West 19th Street, New York, NY 10011, New York, NY, US",
-      "format": "in-person",
-      "organizer": "ML/AI Conversations",
-      "description": "Understanding and Advancing General Intelligence",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/aimlc-meetup-did-ai-break-the-navier-stokes-equations-tickets-887661769247",
-      "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-28T20:47:34.346348+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/aimlc-meetup-did-ai-break-the-navier-stokes-equations-tickets-887661769247"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "28cfd3ff73074ee9",
-      "title": "From Pilot to Patient: Deploying AI Agents in Healthcare",
-      "start": "2026-12-08T17:30:00-05:00",
-      "end": "2026-12-08T21:00:00-05:00",
-      "time_known": true,
-      "venue": "Civic Hall, 124 E 14th St, New York, NY 10003, USA, Civic Hall, 124 E 14th St, New York, NY 10003, USA, New York City, NY, US",
-      "format": "in-person",
-      "organizer": "Christopher Martinez, Arun Prasad, Civic Hall, Sharon Rao, Sahar Mor (Bond AI), Tara Sangal, Rafa Barroso, Andrés Cano, Mateo Zarate",
-      "description": "Tue, Dec 8, 5:30 PM at Civic Hall, New York City. Free. 65 attending. Approval required. Hosted by Christopher Martinez, Arun Prasad. More AI events in New York City on Mimetic.",
-      "categories": [
-        "AI/ML",
-        "Agents"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://events.trymimetic.com/events/nyc/from-pilot-to-patient-deploying-ai-agents-in-healthcare-dec-2026",
-      "source_name": "events.trymimetic.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
-      "sources": [
-        "https://events.trymimetic.com/events/nyc/from-pilot-to-patient-deploying-ai-agents-in-healthcare-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "80711c8c990359c1",
-      "title": "Building AI Applications at Scale (New York City)",
-      "start": "2026-12-08T18:00:00-05:00",
-      "end": "2026-12-08T21:00:00-05:00",
-      "time_known": true,
-      "venue": "159 W 25th St 3rd floor, 159 West 25th Street, #3rd floor, New York, NY 10001, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Altinity Inc",
-      "description": "AI demos are everywhere? But what is actually working in production? Joins us for practical engineering stories and lessons learned.",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/building-ai-applications-at-scale-new-york-city-tickets-2004916706841",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/building-ai-applications-at-scale-new-york-city-tickets-2004916706841",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/building-ai-applications-at-scale-new-york-city-tickets-2004916706841"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "4d1bfb697608aab8",
-      "title": "Pixels and Poetics [exhibition opening]",
-      "start": "2026-12-08T18:00:00-05:00",
-      "end": "2026-12-08T20:00:00-05:00",
-      "time_known": true,
-      "venue": "Bohemian National Hall, 321 East 73rd Street, New York, NY 10021, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Czech Center New York",
-      "description": "Explore photography and AI at an exhibition opening with a curator-led tour and an interactive performance by Lenka Hámošová.",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/pixels-and-poetics-exhibition-opening-tickets-2004793271643",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/pixels-and-poetics-exhibition-opening-tickets-2004793271643",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/pixels-and-poetics-exhibition-opening-tickets-2004793271643"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "5007514c59849f16",
-      "title": "Data and AI Beyond the Demo: An Executive Roundtable & Dinner",
-      "start": "2026-12-08T18:30:00-05:00",
-      "end": "2026-12-08T21:30:00-05:00",
-      "time_known": true,
-      "venue": "New York City, New York City, NY, US",
-      "format": "in-person",
-      "organizer": "TiDB, powered by PingCAP, Philippe Felix, Ritika, Sahar Mor (Bond AI)",
-      "description": "Tue, Dec 8, 6:30 PM in New York City. Free. Approval required. Hosted by TiDB, powered by PingCAP, Philippe Felix. The demo worked. What happens next? Join a",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/data-and-ai-beyond-the-demo-an-executive-roundtable-dinner-dec-2026",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/data-and-ai-beyond-the-demo-an-executive-roundtable-dinner-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/data-and-ai-beyond-the-demo-an-executive-roundtable-dinner-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "9277ed8cbe404d3a",
-      "title": "NYC AI & Tech Industry Professionals Networking Event",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-08T22:00:00-05:00",
-      "time_known": true,
-      "venue": "Off the Wagon, 109 MacDougal Street, New York, NY 10012, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Business Founders Group",
-      "description": "Connect with AI enthusiasts, technology professionals, startup founders, and business leaders driving the digital world forward!",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "USD 9.85",
-      "is_free": false,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/nyc-ai-tech-industry-professionals-networking-event-tickets-2004164647411",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/nyc-ai-tech-industry-professionals-networking-event-tickets-2004164647411",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/nyc-ai-tech-industry-professionals-networking-event-tickets-2004164647411"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "7925a59c528f7642",
-      "title": "NYC AI & Tech Startups, Investors, Innovators Networking Mixer",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-08T22:00:00-05:00",
-      "time_known": true,
-      "venue": "Off the Wagon, 109 MacDougal Street, New York, NY 10012, New York, NY, US",
-      "format": "in-person",
-      "organizer": "The Founders Club",
-      "description": "Discover cutting-edge AI & ML startups, pitch your ideas, and network with investors, founders, and tech innovators.",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "USD 9.85",
-      "is_free": false,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/nyc-ai-tech-startups-investors-innovators-networking-mixer-tickets-2004164363562",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/nyc-ai-tech-startups-investors-innovators-networking-mixer-tickets-2004164363562",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/nyc-ai-tech-startups-investors-innovators-networking-mixer-tickets-2004164363562"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "2f124f60f97eb871",
-      "title": "AI & Machine Learning Start-Ups, Professionals, Investors Networking NYC",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-08T22:00:00-05:00",
-      "time_known": true,
-      "venue": "Off the Wagon, 109 MacDougal St, New York, NY 10012, USA, New York, NY, New York, NY, us",
-      "format": "in-person",
-      "organizer": "Startup Pitch & Networking – NYC",
-      "description": "**✨ To join this event, please make sure to book your ticket here 👉 [https://www.eventbrite.com/e/nyc-ai-tech-startups-investors-innovators-networking-mix",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.meetup.com/startup-pitch-networking-nyc/events/317311521",
-      "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/startup-pitch-networking-nyc/events/317311521/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.meetup.com/startup-pitch-networking-nyc/events/317311521"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "513eebb7a76d3bcf",
-      "title": "AI Agents & Security: Tapas Night Before the AI Summit",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-08T21:30:00-05:00",
-      "time_known": true,
-      "venue": "New York City, New York City, NY, US",
-      "format": "in-person",
-      "organizer": "Linro, Florian Nitschmann",
-      "description": "Tue, Dec 8, 7 PM in New York City. Sold out. Approval required. Hosted by Linro, Florian Nitschmann. New York gets busy during AI Summit week. We're starting",
-      "categories": [
-        "AI/ML",
-        "Agents"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/ai-agents-security-tapas-night-before-the-ai-summit-dec-2026",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/ai-agents-security-tapas-night-before-the-ai-summit-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-12-04T21:24:50.847149+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/ai-agents-security-tapas-night-before-the-ai-summit-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "f04f7d540824ef7c",
-      "title": "The AI Summit New York 2026",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-09T19:00:00-05:00",
-      "time_known": true,
-      "venue": "Jacob K. Javits Convention Center, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Informa Connect",
-      "description": "Tue, Dec 8, 7 PM at Jacob K. Javits Convention Center, New York City. Hosted by Informa Connect. The flagship commercial AI conference in North America, now",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/the-ai-summit-new-york-2026-dec-2026",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/the-ai-summit-new-york-2026-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/the-ai-summit-new-york-2026-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "e0eaab8a0043f72e",
-      "title": "The AI Summit New York | Where Commercial AI Comes to Life",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-09T19:00:00-05:00",
-      "time_known": true,
-      "venue": "Javits Center, New York, US",
-      "format": "in-person",
-      "organizer": "The AI Summit",
-      "description": "The AI Summit New York, taking place December 9-10, 2026 at the Javits Center in New York, is an essential event for anyone involved in AI, tech innovation, or digital transformation. This prestigious",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://createwith.com/event/new-york-the-ai-summit-new-york-where-commercial-ai-comes-to-life-dec-2026",
-      "source_name": "createwith.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
-      "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://createwith.com/event/new-york-the-ai-summit-new-york-where-commercial-ai-comes-to-life-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "f04f7d540824ef7c",
-      "title": "The AI Summit New York 2026",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-09T19:00:00-05:00",
-      "time_known": true,
-      "venue": "Javits Convention Center, New York, US",
-      "format": "in-person",
-      "organizer": "The AI Summit Series (Informa PLC)",
-      "description": "The AI Summit New York 2026 returns to the Javits Convention Center on December 9-10, bringing together the world's leading AI innovators, enterprise decision-makers, and emerging tech talent for two",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://createwith.com/event/new-york-the-ai-summit-new-york-2026-dec-2026",
-      "source_name": "createwith.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
-      "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://createwith.com/event/new-york-the-ai-summit-new-york-2026-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "4420122bee32c69b",
-      "title": "Hackathon | The AI Summit New York",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-09T19:00:00-05:00",
-      "time_known": true,
-      "venue": "Javits Center, New York City, New York, US",
-      "format": "in-person",
-      "organizer": "The AI Summit New York",
-      "description": "Ready to prototype game-changing AI applications in just eight hours? The Hackathon at The AI Summit [New York](https://www.createwith.com/cities/new-york) is a high-energy, data-driven challenge taki",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://createwith.com/event/new-york-hackathon-the-ai-summit-new-york-dec-2026",
-      "source_name": "createwith.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
-      "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://createwith.com/event/new-york-hackathon-the-ai-summit-new-york-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "513eebb7a76d3bcf",
-      "title": "AI Agents & Security: Tapas Night Before the AI Summit",
-      "start": "2026-12-08T19:00:00-05:00",
-      "end": "2026-12-08T21:30:00-05:00",
-      "time_known": true,
-      "venue": "New York City, New York City, NY, US",
-      "format": "in-person",
-      "organizer": "Florian Nitschmann",
-      "description": "Tue, Dec 8, 7 PM in New York City. Sold out. Approval required. Hosted by Florian Nitschmann. New York gets busy during AI Summit week. We're starting it the",
-      "categories": [
-        "AI/ML",
-        "Agents"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://events.trymimetic.com/events/nyc/ai-agents-security-tapas-night-before-the-ai-summit-dec-2026",
-      "source_name": "events.trymimetic.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-12T20:41:42.016734+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
-      "sources": [
-        "https://events.trymimetic.com/events/nyc/ai-agents-security-tapas-night-before-the-ai-summit-dec-2026"
       ],
       "extraction": "jsonld"
     },
@@ -590,7 +57,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-the-ai-summit-new-york-where-commercial-ai-comes-to-life-dec-2026"
       ],
@@ -620,7 +87,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-the-ai-summit-new-york-2026-dec-2026"
       ],
@@ -651,7 +118,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-hackathon-the-ai-summit-new-york-dec-2026"
       ],
@@ -681,364 +148,9 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://conventiongrid.com/shows/the-ai-summit-new-york/2026/new-york"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "a913832d18ffeb2d",
-      "title": "Integrating Blockchain and AI (Artificial Intelligence) | New York City",
-      "start": "2026-12-09T00:00:00-05:00",
-      "end": "2026-12-09T00:00:00-05:00",
-      "time_known": false,
-      "venue": "New York, Online Event, New York, NY, US",
-      "format": "in-person",
-      "organizer": "",
-      "description": "2-hours live online training to help you navigate the convergence of Blockchain and AI (Artificial Intelligence).",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/integrating-blockchain-and-ai-artificial-intelligence-new-york-city-tickets-1968901767187",
-      "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-25T22:12:33.616328+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/integrating-blockchain-and-ai-artificial-intelligence-new-york-city-tickets-1968901767187"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "f4b4865b3ece25d4",
-      "title": "Introduction to Statistical Computing with the R Programming Language",
-      "start": "2026-12-09T09:30:00-05:00",
-      "end": "2026-12-09T12:30:00-05:00",
-      "time_known": true,
-      "venue": "Pier 57 (Seahorse Community Classroom), 25 11th Avenue, Seahorse Classroom, New York, NY 10011, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Anthony Damico",
-      "description": "This hands-on workshop mixes powerpoint-free discussion of open source R with guided coding examples for data analysis. Bring your laptop!!",
-      "categories": [
-        "Emerging Tech"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/introduction-to-statistical-computing-with-the-r-programming-language-tickets-2004785948740",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/introduction-to-statistical-computing-with-the-r-programming-language-tickets-2004785948740",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/introduction-to-statistical-computing-with-the-r-programming-language-tickets-2004785948740"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "d614529b1e992e09",
-      "title": "Entrepreneur of Influence Challenge",
-      "start": "2026-12-09T10:00:00-05:00",
-      "end": "2026-12-10T12:00:00-05:00",
-      "time_known": true,
-      "venue": "New York, Location TBA, New York, NY 10001, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Global Startup Ecosystem",
-      "description": "How to Leverage Live Digital Events to Accelerate Growth, Revenue & Opportunities in the AI Economy",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860",
-      "source_name": "Eventbrite",
-      "registration_url": "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "83bd3a02d0eedd53",
-      "title": "Integrating Blockchain and AI (Artificial Intelligence) | New York City",
-      "start": "2026-12-09T12:00:00-05:00",
-      "end": "2026-12-09T14:00:00-05:00",
-      "time_known": true,
-      "venue": "New York, Online Event, New York, NY 10001, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Blockchain Smart Solutions",
-      "description": "2-hours live online training to help you navigate the convergence of Blockchain and AI (Artificial Intelligence).",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "USD 399.0",
-      "is_free": false,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/integrating-blockchain-and-ai-artificial-intelligence-new-york-city-tickets-844203755157",
-      "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
-      "first_seen": "2026-11-28T20:47:34.346348+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/integrating-blockchain-and-ai-artificial-intelligence-new-york-city-tickets-844203755157"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "a834ae2e5cafd0c0",
-      "title": "Enterprise AI - LLM Observability",
-      "start": "2026-12-09T17:30:00-05:00",
-      "end": "2026-12-09T20:30:00-05:00",
-      "time_known": true,
-      "venue": "New York, US",
-      "format": "in-person",
-      "organizer": "NYC AI Developers Group",
-      "description": "Explore LLM observability and production-ready agentic AI with Snowflake and Aiven experts in New York on 9 December 2026. Hosted by the NYC AI Developers Group, this Enterprise AI Showcase is designed for practitioners building, deploying and scaling AI inside organisations. The wider focus covers the difficult journey from pilot to production, in",
-      "categories": [
-        "AI/ML",
-        "Agents"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://createwith.com/event/new-york-enterprise-ai-llm-observability-dec-2026",
-      "source_name": "createwith.com",
-      "registration_url": "https://createwith.com/event/new-york-enterprise-ai-llm-observability-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-12-05T21:11:16.861730+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://createwith.com/event/new-york-enterprise-ai-llm-observability-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "08701faa3e8ff77e",
-      "title": "THE AI SUMMIT - After hours.",
-      "start": "2026-12-09T18:00:00-05:00",
-      "end": "2026-12-09T20:30:00-05:00",
-      "time_known": true,
-      "venue": "Nittis Italian Restaurant in Hell's Kitchen, Nittis Italian Restaurant in Hell's Kitchen, 523 9th Ave, New York, NY 10018, USA, New York, NY, US",
-      "format": "in-person",
-      "organizer": "Vapi Events, LangChain Events",
-      "description": "Wed, Dec 9, 6 PM at Nittis Italian Restaurant in Hell's Kitchen, New York City. Sold out. Approval required. Hosted by Vapi Events, LangChain Events. More AI events in New York City on Mimetic.",
-      "categories": [
-        "AI/ML",
-        "Agents"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/the-ai-summit-after-hours-dec-2026",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/the-ai-summit-after-hours-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-12T20:41:42.016734+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/the-ai-summit-after-hours-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "8dac3afea37fa6e9",
-      "title": "NYC Urban Tech - Monthy Hack Night",
-      "start": "2026-12-09T18:00:00-05:00",
-      "end": "2026-12-09T20:00:00-05:00",
-      "time_known": true,
-      "venue": "New York City, New York City, NY, US",
-      "format": "in-person",
-      "organizer": "Daniel Gonzalez",
-      "description": "Wed, Dec 9, 6 PM in New York City. Sold out. 35 attending. Hosted by Daniel Gonzalez. Co-work with other Urban Tech enthusiasts on your ai, mapping, sensor",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/nyc-urban-tech-monthy-hack-night-dec-2026",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/nyc-urban-tech-monthy-hack-night-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-12-05T21:11:16.861730+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/nyc-urban-tech-monthy-hack-night-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "8dac3afea37fa6e9",
-      "title": "NYC Urban Tech - Monthy Hack Night",
-      "start": "2026-12-09T18:00:00-05:00",
-      "end": "2026-12-09T20:00:00-05:00",
-      "time_known": true,
-      "venue": "Carmela Coffee - West Village, 10 5th Ave, New York, NY 10011, USA, Carmela Coffee - West Village, 10 5th Ave, New York, NY 10011, USA, New York City, NY, US",
-      "format": "in-person",
-      "organizer": "NYC Urban Tech, Daniel Gonzalez",
-      "description": "Wed, Dec 9, 6 PM at Carmela Coffee - West Village, New York City. Free. 20 attending. Hosted by NYC Urban Tech, Daniel Gonzalez. More AI events in New York City on Mimetic.",
-      "categories": [
-        "AI/ML",
-        "Emerging Tech"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://events.trymimetic.com/events/nyc/nyc-urban-tech-monthy-hack-night-dec-2026",
-      "source_name": "events.trymimetic.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-28T20:47:34.346348+00:00",
-      "sources": [
-        "https://events.trymimetic.com/events/nyc/nyc-urban-tech-monthy-hack-night-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "577b93c7d2c17203",
-      "title": "After the Demo: NYC Data & AI Builders Happy Hour",
-      "start": "2026-12-09T18:30:00-05:00",
-      "end": "2026-12-09T20:30:00-05:00",
-      "time_known": true,
-      "venue": "The Bronx Brewery & Hudson Yards Kitchen, The Bronx Brewery & Hudson Yards Kitchen, 20 Hudson Yards Unit 207, New York, NY 10001, USA, New York, NY, US",
-      "format": "in-person",
-      "organizer": "TiDB, powered by PingCAP, Ritika, Philippe Felix, Sahar Mor (Bond AI)",
-      "description": "Wed, Dec 9, 6:30 PM at The Bronx Brewery & Hudson Yards Kitchen, New York City. Free. Approval required. Hosted by TiDB, powered by PingCAP, Ritika. More AI events in New York City on Mimetic.",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/after-the-demo-nyc-data-ai-builders-happy-hour-dec-2026",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/after-the-demo-nyc-data-ai-builders-happy-hour-dec-2026",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/after-the-demo-nyc-data-ai-builders-happy-hour-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "577b93c7d2c17203",
-      "title": "After the Demo: NYC Data & AI Builders Happy Hour",
-      "start": "2026-12-09T18:30:00-05:00",
-      "end": "2026-12-09T20:30:00-05:00",
-      "time_known": true,
-      "venue": "The Bronx Brewery & Hudson Yards Kitchen, 20 Hudson Yards Unit 207, New York, NY 10001, USA, New York, NY, New York, NY, us",
-      "format": "in-person",
-      "organizer": "Real Time Data at Scale - New York",
-      "description": "Data and AI are serious work. Happy hour doesn’t have to be. In New York for The AI Summit or working with data and AI right here in the city? Join TiDB f",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.meetup.com/real-time-data-at-scale-new-york/events/317401866",
-      "source_name": "Meetup",
-      "registration_url": "https://www.meetup.com/real-time-data-at-scale-new-york/events/317401866/",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://www.meetup.com/real-time-data-at-scale-new-york/events/317401866"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "ae51e27fa65fd86e",
-      "title": "Pitch for $5K: 1PB Founder Pitch Night",
-      "start": "2026-12-09T19:00:00-05:00",
-      "end": "2026-12-09T19:00:00-05:00",
-      "time_known": true,
-      "venue": "The Grisly Pear Midtown, 243 W 54th St, New York, NY, New York, US",
-      "format": "in-person",
-      "organizer": "1PB.org (One Percent Back)",
-      "description": "Fireside chat with Louis Vichy (OpenRouter) followed by founder pitches; audience votes to award $5,000. Free for founders — especially students and early-20s builders using AI. Pitch applications clo",
-      "categories": [
-        "AI/ML",
-        "Students"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://createwith.com/event/new-york-pitch-for-5k-1pb-founder-pitch-night-dec-2026",
-      "source_name": "createwith.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
-      "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://createwith.com/event/new-york-pitch-for-5k-1pb-founder-pitch-night-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "237edb392d8a825e",
-      "title": "Flatiron AI Reading Group (FLAIR)",
-      "start": "2026-12-09T19:30:00-05:00",
-      "end": "2026-12-09T21:00:00-05:00",
-      "time_known": true,
-      "venue": "New York City, New York City, NY, US",
-      "format": "in-person",
-      "organizer": "Sapien Team",
-      "description": "Wed, Dec 9, 7:30 PM in New York City. Free. Approval required. Hosted by Sapien Team. Every Wednesday, we pick a cool AI paper, discuss it as a group, and",
-      "categories": [
-        "AI/ML"
-      ],
-      "cost": "Free",
-      "is_free": true,
-      "student_only": false,
-      "source_url": "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-2",
-      "source_name": "confs.ai",
-      "registration_url": "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-2",
-      "verification": "verified",
-      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
-      "confidence": 90,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
-      "sources": [
-        "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-2"
       ],
       "extraction": "jsonld"
     },
@@ -1066,7 +178,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-pitch-for-5k-1pb-founder-pitch-night-dec-2026"
       ],
@@ -1110,7 +222,7 @@
       "venue": "JFK27 - Hank, 12 W 39th St, New York, NY 10018, USA, New York, NY, New York, NY, us",
       "format": "in-person",
       "organizer": "NYC Amazon Web Services User Group & Forums",
-      "description": "Join fellow NYC builders for a half-day of hands-on learning, friendly competition, and community connection the week after AWS re:Invent. During this inte",
+      "description": "It’s almost here! The Winter 2026 AWS Jam gives participants a chance to put their AWS skills to the test. Participants will form teams in the room (no nee",
       "categories": [
         "AI/ML"
       ],
@@ -1124,7 +236,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.meetup.com/awsnewyork/events/317522288"
       ],
@@ -1153,7 +265,7 @@
       "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
       "confidence": 55,
       "first_seen": "2026-11-28T20:47:34.346348+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-for-beginners-tickets-2004389979385"
       ],
@@ -1168,7 +280,7 @@
       "venue": "Fabrik NYC, Fabrik NYC, 12-16 Vestry St 4th Floor, New York, NY 10013, USA, New York, NY, US",
       "format": "in-person",
       "organizer": "Benjamin Aronov, Fabrik NYC, Vonage Developer, Max Chambers, Sahar Mor (Bond AI)",
-      "description": "Thu, Dec 10, 5:30 PM at Fabrik NYC, New York City. Free. 196 attending. Approval required. Hosted by Benjamin Aronov, Fabrik NYC. More AI events in New York City on Mimetic.",
+      "description": "Thu, Dec 10, 5:30 PM at Fabrik NYC, New York City. Free. 215 attending. Approval required. Hosted by Benjamin Aronov, Fabrik NYC. More AI events in New York City on Mimetic.",
       "categories": [
         "AI/ML",
         "Emerging Tech"
@@ -1178,12 +290,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/nyc-ai-builder-nights-pizza-prompts-dec-2026",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/nyc-ai-builder-nights-pizza-prompts-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-12-04T21:24:50.847149+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/nyc-ai-builder-nights-pizza-prompts-dec-2026"
       ],
@@ -1198,7 +310,7 @@
       "venue": "New York City, New York City, NY, US",
       "format": "in-person",
       "organizer": "Daytona, Max Kuivenhoven, MongoDB",
-      "description": "Thu, Dec 10, 5:30 PM in New York City. Free. 487 attending. Approval required. Hosted by Daytona, Max Kuivenhoven. An event dedicated to exploring all things",
+      "description": "Thu, Dec 10, 5:30 PM in New York City. Free. 566 attending. Approval required. Hosted by Daytona, Max Kuivenhoven. An event dedicated to exploring all things",
       "categories": [
         "AI/ML"
       ],
@@ -1207,12 +319,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/daytona-ai-builders-nyc-december-2026-dec-2026",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/daytona-ai-builders-nyc-december-2026-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-12T20:41:42.016734+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/daytona-ai-builders-nyc-december-2026-dec-2026"
       ],
@@ -1227,7 +339,7 @@
       "venue": "166 Crosby St 11th floor, 166 Crosby St 11th floor, New York, NY 10012, USA, New York, NY, US",
       "format": "in-person",
       "organizer": "Automattic Events",
-      "description": "Thu, Dec 10, 5:30 PM at 166 Crosby St 11th floor, New York City. Free. 233 attending. Hosted by Automattic Events. dev/ai/nyc Join us for a fireside chat",
+      "description": "Thu, Dec 10, 5:30 PM at 166 Crosby St 11th floor, New York City. Free. 307 attending. Hosted by Automattic Events. dev/ai/nyc Join us for a fireside chat",
       "categories": [
         "AI/ML"
       ],
@@ -1236,12 +348,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/devainyc-dec-2026",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/devainyc-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/devainyc-dec-2026"
       ],
@@ -1271,7 +383,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-26T22:10:40.302339+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-nyc-ai-network-holiday-exchange-dec-2026"
       ],
@@ -1283,7 +395,7 @@
       "start": "2026-12-10T18:30:00-05:00",
       "end": "2026-12-10T20:30:00-05:00",
       "time_known": true,
-      "venue": "Sentir Vegan Mexican Restaurant, 37 W 19th St, New York, NY 10011, USA, New York, NY, New York, NY, us",
+      "venue": "113 N 3rd St, 113 N 3rd St, Brooklyn, NY 11249, USA, Brooklyn, NY, Brooklyn, NY, us",
       "format": "in-person",
       "organizer": "AI & Technology Leaders NYC",
       "description": "Four communities. One city. One evening. Join us for a holiday networking evening bringing together New York City’s AI, technology, finance, and startup c",
@@ -1296,12 +408,12 @@
       "student_only": false,
       "source_url": "https://www.meetup.com/new-york-young-professionals-meetup-group/events/317309869",
       "source_name": "Meetup",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.meetup.com/new-york-young-professionals-meetup-group/events/317309869/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.meetup.com/new-york-young-professionals-meetup-group/events/317309869"
       ],
@@ -1330,7 +442,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.hackathonradar.com/database/hackathon/robot-hackathon-sim-jam-2026"
       ],
@@ -1347,6 +459,7 @@
       "organizer": "",
       "description": "Event Description New York built the advertising industry. Now AI is rebuilding it, and we want you in the room when it happens. Madison Avenue is a one-day hackathon hosted by localhost:nyc and Plug and Play, built around real problems from the media and advertising companies in Plug and Play’s network. Come build the startups that will define the",
       "categories": [
+        "AI/ML",
         "Emerging Tech"
       ],
       "cost": "Cost not listed",
@@ -1359,7 +472,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.hackathonradar.com/database/hackathon/madison-avenue-the-media-and-advertising-hackathon-powered-b-2026"
       ],
@@ -1383,12 +496,12 @@
       "student_only": false,
       "source_url": "https://www.meetup.com/startup-grind-nyc/events/317554106",
       "source_name": "Meetup",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.meetup.com/startup-grind-nyc/events/317554106/",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-24T22:56:40.581888+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.meetup.com/startup-grind-nyc/events/317554106"
       ],
@@ -1405,6 +518,8 @@
       "organizer": "",
       "description": "Design the CFO Agent Spend a day inside SMBC, one of the world's largest banks. Work in a team to design an AI helper for a real finance team, then pitch it to SMBC's CFO. No coding or finance experience needed. What you get Coaching from SMBC finance leadersA chance to pitch to SMBC's CFO and win the CFO Agent AwardA look at finance careers and ho",
       "categories": [
+        "AI/ML",
+        "Agents",
         "Emerging Tech"
       ],
       "cost": "Cost not listed",
@@ -1417,7 +532,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.hackathonradar.com/database/hackathon/smbc-cfo-hackathon-2026"
       ],
@@ -1441,12 +556,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/in-person-building-an-ai-chief-of-staff-for-small-business-registration-2004594769919",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/in-person-building-an-ai-chief-of-staff-for-small-business-registration-2004594769919",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/in-person-building-an-ai-chief-of-staff-for-small-business-registration-2004594769919"
       ],
@@ -1470,27 +585,27 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/nyc-ai-startups-lunch-and-happy-hour-networking-event-exchange-biz-cards-tickets-1995356653464",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/nyc-ai-startups-lunch-and-happy-hour-networking-event-exchange-biz-cards-tickets-1995356653464",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/nyc-ai-startups-lunch-and-happy-hour-networking-event-exchange-biz-cards-tickets-1995356653464"
       ],
       "extraction": "jsonld"
     },
     {
-      "id": "45b1edc212b6ade0",
+      "id": "d219ca1ce02526d5",
       "title": "Agentic AI Hackathon NYC",
-      "start": "2026-12-11T19:00:00-05:00",
-      "end": "2026-12-11T19:00:00-05:00",
-      "time_known": true,
+      "start": "2026-12-12T00:00:00-05:00",
+      "end": "2026-12-12T00:00:00-05:00",
+      "time_known": false,
       "venue": "Financial District, New York, US",
       "format": "in-person",
       "organizer": "Financial District",
-      "description": "Build and deploy an autonomous AI system at this hands-on hackathon in New York’s Financial District, beginning **12 December 2026**. Agentic AI Hackathon NYC explores the fundamentals of agentic art",
+      "description": "Build and deploy an autonomous AI system at this hands-on hackathon in New York’s Financial District, beginning 12 December 2026. Agentic AI Hackathon NYC explores the fundamentals of agentic artificial intelligence through practical training and collaborative building. Participants will work with Langflow and CrewAI to create prototypes capable of",
       "categories": [
         "AI/ML",
         "Agents",
@@ -1501,27 +616,27 @@
       "student_only": false,
       "source_url": "https://createwith.com/event/new-york-agentic-ai-hackathon-nyc-dec-2026",
       "source_name": "createwith.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
-      "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "registration_url": "https://createwith.com/event/new-york-agentic-ai-hackathon-nyc-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
+      "first_seen": "2026-12-10T03:59:16.506478+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-agentic-ai-hackathon-nyc-dec-2026"
       ],
       "extraction": "jsonld"
     },
     {
-      "id": "d7d8e7974aec45a2",
+      "id": "32bcb1bf85542127",
       "title": "Merry Shipmas · New York",
-      "start": "2026-12-13T19:00:00-05:00",
-      "end": "2026-12-13T19:00:00-05:00",
-      "time_known": true,
+      "start": "2026-12-14T00:00:00-05:00",
+      "end": "2026-12-14T23:59:59-05:00",
+      "time_known": false,
       "venue": "Fractal Campus, New York, US",
       "format": "in-person",
       "organizer": "NERDCONF",
-      "description": "NERDCONF’s Merry Shipmas — New York edition. In-person Christmas hackathon on 14 Dec 2026 (18:00–21:00) at Fractal Campus, Brooklyn. Build with AI, ship a product in 7 days, prizes including OpenAI cr",
+      "description": "NERDCONF’s Merry Shipmas — New York edition. In-person Christmas hackathon on 14 Dec 2026 (18:00–21:00) at Fractal Campus, Brooklyn. Build with AI, ship a product in 7 days, prizes including OpenAI credits and Nebius credits.",
       "categories": [
         "AI/ML",
         "Emerging Tech",
@@ -1532,43 +647,14 @@
       "student_only": false,
       "source_url": "https://createwith.com/event/new-york-merry-shipmas-new-york-dec-2026",
       "source_name": "createwith.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "The page is reachable, but matching structured title, date and location evidence could not be confirmed. Details may have been extracted by AI.",
-      "confidence": 55,
-      "first_seen": "2026-12-05T21:11:16.861730+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "registration_url": "https://createwith.com/event/new-york-merry-shipmas-new-york-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
+      "first_seen": "2026-12-10T03:59:16.506478+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-merry-shipmas-new-york-dec-2026"
-      ],
-      "extraction": "jsonld"
-    },
-    {
-      "id": "b51f35c25a099217",
-      "title": "NYC Women in Tech: Founders & Professionals Networking Night",
-      "start": "2026-12-14T00:00:00-05:00",
-      "end": "2026-12-14T00:00:00-05:00",
-      "time_known": false,
-      "venue": "231 2nd Ave, The Laurels Cafe and Bar, 231 2nd Avenue, New York, NY, US",
-      "format": "in-person",
-      "organizer": "",
-      "description": "Connect with women in tech, startups, and innovation. Network, share ideas, and build meaningful professional relationships.",
-      "categories": [
-        "Emerging Tech"
-      ],
-      "cost": "Cost not listed",
-      "is_free": null,
-      "student_only": false,
-      "source_url": "https://www.eventbrite.com/e/nyc-women-in-tech-founders-professionals-networking-night-tickets-2004431115424",
-      "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
-      "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-11-25T22:12:33.616328+00:00",
-      "sources": [
-        "https://www.eventbrite.com/e/nyc-women-in-tech-founders-professionals-networking-night-tickets-2004431115424"
       ],
       "extraction": "jsonld"
     },
@@ -1590,12 +676,12 @@
       "student_only": false,
       "source_url": "https://happening-nyc.com/event/cuny-tech-prep-demo-night-2026-sponsored-by-linkedin-7a09416a1f51277e780a476a1c5124787e0e",
       "source_name": "happening-nyc.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://happening-nyc.com/event/cuny-tech-prep-demo-night-2026-sponsored-by-linkedin-7a09416a1f51277e780a476a1c5124787e0e",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-18T21:10:24.492633+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://happening-nyc.com/event/cuny-tech-prep-demo-night-2026-sponsored-by-linkedin-7a09416a1f51277e780a476a1c5124787e0e"
       ],
@@ -1607,10 +693,10 @@
       "start": "2026-12-14T18:00:00-05:00",
       "end": "2026-12-14T21:00:00-05:00",
       "time_known": true,
-      "venue": "Private venue, 598 Broadway, New York, NY, United States",
+      "venue": "Private venue, New York City",
       "format": "in-person",
       "organizer": "AI Tinkerers - New York City",
-      "description": "Everyone has an agent demo. Few have an agent with a job. On Monday, December 14, come meet the NYC builders who run those agents. What does an agent cost to run on a busy day? When it does the wrong ...",
+      "description": "Everyone has an agent demo. Few have an agent with a job. See how NYC builders use AI agents in production, then ask them what happens on a busy day, what it costs to run, and who catches it when something ...",
       "categories": [
         "AI/ML",
         "Agents"
@@ -1620,12 +706,12 @@
       "student_only": false,
       "source_url": "https://nyc.aitinkerers.org/p/ai-agents-in-production-demo-day-ft-sona-spotlight-restaurant-and-retail-ai",
       "source_name": "nyc.aitinkerers.org",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://nyc.aitinkerers.org/p/ai-agents-in-production-demo-day-ft-sona-spotlight-restaurant-and-retail-ai",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-12-01T03:38:37.346427+00:00",
-      "last_checked": "2026-12-05T21:11:16.861730+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://nyc.aitinkerers.org/p/ai-agents-in-production-demo-day-ft-sona-spotlight-restaurant-and-retail-ai"
       ],
@@ -1649,12 +735,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/cuny-tech-prep-demo-night-2026-sponsored-by-linkedin-tickets-2003360323657",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/cuny-tech-prep-demo-night-2026-sponsored-by-linkedin-tickets-2003360323657",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/cuny-tech-prep-demo-night-2026-sponsored-by-linkedin-tickets-2003360323657"
       ],
@@ -1668,7 +754,7 @@
       "time_known": true,
       "venue": "Fractal Tech, Fractal Tech, 111 Conselyea St Fl 2, Brooklyn, NY 11211, USA, Brooklyn, NY, US",
       "format": "in-person",
-      "organizer": "NERDCONF, Fractal NYC, Sahar Mor (Bond AI), Nebius Developer Community, Team @ AudaciousAF",
+      "organizer": "NERDCONF, Fractal NYC, Sahar Mor (Bond AI), Nebius Developer Community, Team @ AudaciousAF, Fetch.ai Innovation Lab",
       "description": "Mon, Dec 14, 6 PM at Fractal Tech, New York City. Free. Hosted by NERDCONF, Fractal NYC. MERRY SHIPMAS 🎄 The nerdiest Christmas hackathon. This is the New",
       "categories": [
         "AI/ML",
@@ -1679,12 +765,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/merry-shipmas-new-york-dec-2026",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/merry-shipmas-new-york-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-12-04T21:24:50.847149+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/merry-shipmas-new-york-dec-2026"
       ],
@@ -1720,6 +806,35 @@
       "extraction": "jsonld"
     },
     {
+      "id": "b51f35c25a099217",
+      "title": "NYC Women in Tech: Founders & Professionals Networking Night",
+      "start": "2026-12-14T19:00:00-05:00",
+      "end": "2026-12-14T22:00:00-05:00",
+      "time_known": true,
+      "venue": "231 2nd Ave, The Laurels Cafe and Bar, 231 2nd Avenue, New York, NY 10003, New York, NY, US",
+      "format": "in-person",
+      "organizer": "The Founders Club",
+      "description": "Connect with women in tech, startups, and innovation. Network, share ideas, and build meaningful professional relationships.",
+      "categories": [
+        "Emerging Tech"
+      ],
+      "cost": "USD 9.85",
+      "is_free": false,
+      "student_only": false,
+      "source_url": "https://www.eventbrite.com/e/nyc-women-in-tech-founders-professionals-networking-night-tickets-2004431115424",
+      "source_name": "Eventbrite",
+      "registration_url": "https://www.eventbrite.com/e/nyc-women-in-tech-founders-professionals-networking-night-tickets-2004431115424",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
+      "first_seen": "2026-11-25T22:12:33.616328+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
+      "sources": [
+        "https://www.eventbrite.com/e/nyc-women-in-tech-founders-professionals-networking-night-tickets-2004431115424"
+      ],
+      "extraction": "jsonld"
+    },
+    {
       "id": "8c8a1877007c4927",
       "title": "Women in AI, Tech & Digital Innovation Networking NYC",
       "start": "2026-12-14T19:00:00-05:00",
@@ -1738,12 +853,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-nyc-tickets-2004430953941",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-nyc-tickets-2004430953941",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/women-in-ai-tech-digital-innovation-networking-nyc-tickets-2004430953941"
       ],
@@ -1757,8 +872,8 @@
       "time_known": true,
       "venue": "New York City, New York City, NY, US",
       "format": "in-person",
-      "organizer": "Ishaan Das, Riya Goel, No More Cafe Nogueira",
-      "description": "Mon, Dec 14, 7 PM in New York City. Free. 249 attending. Approval required. Hosted by Ishaan Das, Riya Goel. Hosted by Ishaan Das and TechBrig at No More. A",
+      "organizer": "Ishaan Das, Riya Goel, Jigisha Bagchi, No More Cafe Nogueira",
+      "description": "Mon, Dec 14, 7 PM in New York City. Free. 299 attending. Approval required. Hosted by Ishaan Das, Riya Goel. Hosted by Ishaan Das and TechBrig at No More. A",
       "categories": [
         "AI/ML",
         "Emerging Tech"
@@ -1768,12 +883,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/after-hours-at-no-more-investors-operators-dec-2026",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/after-hours-at-no-more-investors-operators-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-12-04T21:24:50.847149+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/after-hours-at-no-more-investors-operators-dec-2026"
       ],
@@ -1861,7 +976,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-the-next-ai-dec-2026"
       ],
@@ -1885,12 +1000,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/ai-in-the-classroom-a-math-for-america-fireside-chat-tickets-2004980362236",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/ai-in-the-classroom-a-math-for-america-fireside-chat-tickets-2004980362236",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-in-the-classroom-a-math-for-america-fireside-chat-tickets-2004980362236"
       ],
@@ -1905,7 +1020,7 @@
       "venue": "Gunderson Dettmer, Gunderson Dettmer, 1250 Broadway, New York, NY 10001, USA, New York, NY, US",
       "format": "in-person",
       "organizer": "Bella Pivo, Greg Raiz, Jess Lynch, Gunderson Dettmer",
-      "description": "Tue, Dec 15, 5:30 PM at Gunderson Dettmer, New York City. Sold out. Approval required. Hosted by Bella Pivo, Greg Raiz. More AI events in New York City on Mimetic.",
+      "description": "Tue, Dec 15, 5:30 PM at Gunderson Dettmer, New York City. Free. Approval required. Hosted by Bella Pivo, Greg Raiz. Apply to demo",
       "categories": [
         "AI/ML"
       ],
@@ -1914,12 +1029,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/ditch-the-deck-nyc-ai-show-not-tell-dec-2026",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/ditch-the-deck-nyc-ai-show-not-tell-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/ditch-the-deck-nyc-ai-show-not-tell-dec-2026"
       ],
@@ -1943,12 +1058,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/ai-circle-x-epam-signal-noise-downtown-nyc-gallery-night-for-ai-researchers-dec",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/ai-circle-x-epam-signal-noise-downtown-nyc-gallery-night-for-ai-researchers-dec",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/ai-circle-x-epam-signal-noise-downtown-nyc-gallery-night-for-ai-researchers-dec"
       ],
@@ -1973,12 +1088,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/build-your-first-ai-agent-tickets-2004279732634",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/build-your-first-ai-agent-tickets-2004279732634",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/build-your-first-ai-agent-tickets-2004279732634"
       ],
@@ -2002,12 +1117,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/therap-ai-tickets-2004088409381",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/therap-ai-tickets-2004088409381",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/therap-ai-tickets-2004088409381"
       ],
@@ -2031,12 +1146,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/nyc-tech-startups-networking-elevator-pitches-event-tickets-2004513350391",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/nyc-tech-startups-networking-elevator-pitches-event-tickets-2004513350391",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-27T21:51:41.372688+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/nyc-tech-startups-networking-elevator-pitches-event-tickets-2004513350391"
       ],
@@ -2060,12 +1175,12 @@
       "student_only": false,
       "source_url": "https://happening-nyc.com/event/queens-tech-night-2026-7a09416a1f51277e780e466a1b50267d7b09",
       "source_name": "happening-nyc.com",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://happening-nyc.com/event/queens-tech-night-2026-7a09416a1f51277e780e466a1b50267d7b09",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-18T21:10:24.492633+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://happening-nyc.com/event/queens-tech-night-2026-7a09416a1f51277e780e466a1b50267d7b09"
       ],
@@ -2089,12 +1204,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/queens-tech-night-2026-tickets-2003770431300",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/queens-tech-night-2026-tickets-2003770431300",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-27T21:51:41.372688+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/queens-tech-night-2026-tickets-2003770431300"
       ],
@@ -2131,7 +1246,7 @@
     },
     {
       "id": "db0286030374df1f",
-      "title": "AI Dinner NY — RSI, n = np, and AGI 2027",
+      "title": "AI 2027 Predictions",
       "start": "2026-12-16T18:30:00-05:00",
       "end": "2026-12-16T21:00:00-05:00",
       "time_known": true,
@@ -2147,12 +1262,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/ai-socratic-december-dec-2026",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/ai-socratic-december-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-12-03T15:42:29.027039+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/ai-socratic-december-dec-2026"
       ],
@@ -2176,12 +1291,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-3",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-3",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-3"
       ],
@@ -2205,12 +1320,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/hackerx-new-york-city-ai-employer-ticket-1217-tickets-1982701841581",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/hackerx-new-york-city-ai-employer-ticket-1217-tickets-1982701841581",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/hackerx-new-york-city-ai-employer-ticket-1217-tickets-1982701841581"
       ],
@@ -2246,6 +1361,35 @@
       "extraction": "jsonld"
     },
     {
+      "id": "01ee5d7a0a44fa32",
+      "title": "Haiti Tech Summit 10th Annual Edition",
+      "start": "2026-12-22T11:00:00-05:00",
+      "end": "2026-12-22T13:00:00-05:00",
+      "time_known": true,
+      "venue": "New York, Location Virtual, New York, NY 10001, New York, NY, US",
+      "format": "in-person",
+      "organizer": "Global Startup Ecosystem",
+      "description": "Deemed the “Davos of the Caribbean”Haiti Tech Summit brings together thousands of entrepreneurs, investors, pioneers, and creatives together",
+      "categories": [
+        "Emerging Tech"
+      ],
+      "cost": "Free",
+      "is_free": true,
+      "student_only": false,
+      "source_url": "https://www.eventbrite.com/e/haiti-tech-summit-10th-annual-edition-tickets-1985988046709",
+      "source_name": "Eventbrite",
+      "registration_url": "https://www.eventbrite.com/e/haiti-tech-summit-10th-annual-edition-tickets-1985988046709",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
+      "first_seen": "2026-12-10T03:59:16.506478+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
+      "sources": [
+        "https://www.eventbrite.com/e/haiti-tech-summit-10th-annual-edition-tickets-1985988046709"
+      ],
+      "extraction": "jsonld"
+    },
+    {
       "id": "04c2ef40c576d4b7",
       "title": "Founders Holiday Mixer (w/ The AI Collective)",
       "start": "2026-12-22T18:00:00-05:00",
@@ -2263,12 +1407,12 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/founders-holiday-mixer-w-the-ai-collective-dec-2026",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/founders-holiday-mixer-w-the-ai-collective-dec-2026",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/founders-holiday-mixer-w-the-ai-collective-dec-2026"
       ],
@@ -2293,12 +1437,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-nyc-tickets-2004812281502",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/startup-tech-ai-networking-in-nyc-tickets-2004812281502",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-27T21:51:41.372688+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/startup-tech-ai-networking-in-nyc-tickets-2004812281502"
       ],
@@ -2322,14 +1466,43 @@
       "student_only": false,
       "source_url": "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-4",
       "source_name": "confs.ai",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-4",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://confs.ai/events/nyc/flatiron-ai-reading-group-flair-dec-2026-4"
+      ],
+      "extraction": "jsonld"
+    },
+    {
+      "id": "3f7cbeab98465c2b",
+      "title": "Entrepreneur of Influence Challenge",
+      "start": "2026-12-29T10:00:00-05:00",
+      "end": "2026-12-29T12:00:00-05:00",
+      "time_known": true,
+      "venue": "New York, Location TBA, New York, NY 10001, New York, NY, US",
+      "format": "in-person",
+      "organizer": "Global Startup Ecosystem",
+      "description": "How to Leverage Live Digital Events to Accelerate Growth, Revenue & Opportunities in the AI Economy",
+      "categories": [
+        "AI/ML"
+      ],
+      "cost": "Free",
+      "is_free": true,
+      "student_only": false,
+      "source_url": "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860",
+      "source_name": "Eventbrite",
+      "registration_url": "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
+      "first_seen": "2026-12-10T03:59:16.506478+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
+      "sources": [
+        "https://www.eventbrite.com/e/entrepreneur-of-influence-challenge-tickets-2004484085860"
       ],
       "extraction": "jsonld"
     },
@@ -2411,12 +1584,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/ai-ready-startup-accelerator-tickets-2004217891666",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/ai-ready-startup-accelerator-tickets-2004217891666",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/ai-ready-startup-accelerator-tickets-2004217891666"
       ],
@@ -2440,12 +1613,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/reimagining-the-classical-musician-artistic-practice-and-professional-futu-tickets-2004530380328",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/reimagining-the-classical-musician-artistic-practice-and-professional-futu-tickets-2004530380328",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-04T21:24:50.847149+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/reimagining-the-classical-musician-artistic-practice-and-professional-futu-tickets-2004530380328"
       ],
@@ -2462,6 +1635,7 @@
       "organizer": "",
       "description": "Build physical AI applications with real robot arms. Viam is hosting a two-day, hands-on hackathon for curious, ambitious builders who want to go deep on physical AI. You'll get a real robot arm, a camera, a leader arm for teleoperation, and support from Viam experts throughout. No prior robotics experience is required, just an interest in physical",
       "categories": [
+        "AI/ML",
         "Emerging Tech"
       ],
       "cost": "Cost not listed",
@@ -2474,7 +1648,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-08T23:57:42.862576+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.hackathonradar.com/database/hackathon/robot-hackathon-sim-to-real-east-2027"
       ],
@@ -2491,7 +1665,8 @@
       "organizer": "CAMentrepreneurs",
       "description": "Connect with Cambridge and Oxford entrepreneurs, founders and investors in New York on 28 January 2027 for pitches, AI governance insights and curated networking. Running 6:00–9:00pm EST, this in-person CAMentrepreneurs gathering is designed for founders, future founders, innovators and investors looking to exchange ideas and form cross-university",
       "categories": [
-        "AI/ML"
+        "AI/ML",
+        "Students"
       ],
       "cost": "Cost not listed",
       "is_free": null,
@@ -2503,7 +1678,7 @@
       "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
       "confidence": 90,
       "first_seen": "2026-12-05T21:11:16.861730+00:00",
-      "last_checked": "2026-12-08T23:57:42.862576+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://createwith.com/event/new-york-camentrepreneurs-new-york-the-year-ahead-jan-2027"
       ],
@@ -2527,12 +1702,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/women-in-tech-nyc-2026-tickets-2004794649765",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/women-in-tech-nyc-2026-tickets-2004794649765",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-27T21:51:41.372688+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/women-in-tech-nyc-2026-tickets-2004794649765"
       ],
@@ -2556,12 +1731,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/future-of-faith-a-christian-conference-on-ai-tickets-2005169621315",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/future-of-faith-a-christian-conference-on-ai-tickets-2005169621315",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/future-of-faith-a-christian-conference-on-ai-tickets-2005169621315"
       ],
@@ -2586,12 +1761,12 @@
       "student_only": false,
       "source_url": "https://www.eventbrite.com/e/sf-51-feminist-futures-beyond-ai-refusing-inevitability-tickets-2001406695302",
       "source_name": "Eventbrite",
-      "registration_url": "",
-      "verification": "unverified",
-      "verification_reason": "Retained from an earlier collection. This run could not confirm the event again; check the source for changes.",
-      "confidence": 25,
+      "registration_url": "https://www.eventbrite.com/e/sf-51-feminist-futures-beyond-ai-refusing-inevitability-tickets-2001406695302",
+      "verification": "verified",
+      "verification_reason": "Matching title, date and location were found in structured event data on the reachable event page. Registration availability is not guaranteed.",
+      "confidence": 90,
       "first_seen": "2026-11-25T22:12:33.616328+00:00",
-      "last_checked": "2026-12-06T21:08:32.243263+00:00",
+      "last_checked": "2026-12-10T03:59:16.506478+00:00",
       "sources": [
         "https://www.eventbrite.com/e/sf-51-feminist-futures-beyond-ai-refusing-inevitability-tickets-2001406695302"
       ],
