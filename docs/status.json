@@ -1,17 +1,20 @@
 {
   "state": "partial",
-  "last_attempt": "2026-12-23T19:29:36.755291+00:00",
-  "last_success": "2026-12-23T19:29:36.755291+00:00",
-  "message": "46 upcoming events",
+  "last_attempt": "2026-12-24T19:26:23.184359+00:00",
+  "last_success": "2026-12-24T19:26:23.184359+00:00",
+  "message": "42 upcoming events",
   "warnings": [
     "Eventbrite: discovery page unavailable",
+    "Facebook: event page unavailable",
     "Free web search unavailable",
     "No extraction key configured; only structured event data can be read",
+    "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
     "Tavily key not configured; using free web search only",
-    "confs.ai: event page unavailable"
+    "confs.ai: event page unavailable",
+    "nyu.edu: event page unavailable"
   ],
-  "pages_checked": 43,
+  "pages_checked": 51,
   "llm_calls": 0,
   "search_credits_reserved": 0
 }
