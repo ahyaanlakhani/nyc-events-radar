@@ -1,16 +1,18 @@
 {
   "state": "partial",
-  "last_attempt": "2026-12-25T19:14:07.219956+00:00",
-  "last_success": "2026-12-25T19:14:07.219956+00:00",
-  "message": "43 upcoming events",
+  "last_attempt": "2026-12-26T17:56:41.063155+00:00",
+  "last_success": "2026-12-26T17:56:41.063155+00:00",
+  "message": "46 upcoming events",
   "warnings": [
+    "Eventbrite: discovery page unavailable",
     "No extraction key configured; only structured event data can be read",
     "Page budget reached; some sources await the next run",
     "Some events retained from earlier checks",
     "Tavily key not configured; using free web search only",
-    "confs.ai: event page unavailable"
+    "confs.ai: event page unavailable",
+    "udemy.com: event page unavailable"
   ],
-  "pages_checked": 58,
+  "pages_checked": 57,
   "llm_calls": 0,
   "search_credits_reserved": 0
 }
